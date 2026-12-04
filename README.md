@@ -1,3 +1,3 @@
 # test
 nyoba nyoba
-["screenshoot"](ss1/ss.png)
+[screenshoot](ss1/ss.png)
